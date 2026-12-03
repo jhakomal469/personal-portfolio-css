@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komal | Styled Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <h1>Komal's little corner ✿</h1>
+        <p>Student • Creator • Beginner Developer</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section id="about" class="section-card about">
+            <div>
+                <p class="eyebrow">HELLO THERE! ✨</p>
+                <h2>Hi, I'm Komal.</h2>
+                <p>I am a first-year B.Tech CSE student who is learning how websites work.
+                I like painting, sketching, sports and turning small ideas into projects.</p>
+                <a class="button" href="#projects">See my projects</a>
+            </div>
+            <img class="profile-img" src="images/profile-doodle.svg" alt="A simple illustrated student avatar">
+        </section>
+
+        <section id="skills" class="section-card">
+            <h2>My Skills 🌱</h2>
+            <p class="small-note">Still learning, one topic at a time!</p>
+            <table>
+                <thead><tr><th>Skill</th><th>Level</th></tr></thead>
+                <tbody>
+                    <tr><td>HTML</td><td>Beginner</td></tr>
+                    <tr><td>CSS</td><td>Learning</td></tr>
+                    <tr><td>JavaScript</td><td>Learning</td></tr>
+                    <tr><td>Python</td><td>Beginner</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="projects" class="section-card">
+            <h2>Things I've Tried 🎨</h2>
+            <div class="project-list">
+                <article class="project">
+                    <span class="sticker">01</span>
+                    <h3>Personal Portfolio</h3>
+                    <p>A small website to introduce myself using HTML and CSS.</p>
+                </article>
+                <article class="project">
+                    <span class="sticker">02</span>
+                    <h3>To-Do List</h3>
+                    <p>A beginner project for keeping track of daily tasks.</p>
+                </article>
+                <article class="project">
+                    <span class="sticker">03</span>
+                    <h3>Movie Website</h3>
+                    <p>A simple design idea for showing movies in one place.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section-card">
+            <h2>Let's Connect 💌</h2>
+            <form class="contact-form">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" required>
+                <label for="email">Your email</label>
+                <input id="email" name="email" type="email" placeholder="Enter your email" required>
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" placeholder="Write something..." required></textarea>
+                <button class="button" type="submit">Send message</button>
+            </form>
+            <p class="small-note">This is a practice form. It does not send messages to a server.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with a little creativity by Komal ✿</p>
+    </footer>
+    <a class="back-top" href="#top">↑ Top</a>
+</body>
+</html>
